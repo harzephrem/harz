@@ -1,2 +1,2 @@
 # harz
-uhm idk
+first repository
